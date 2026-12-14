@@ -1,0 +1,6 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ProjectLens · 1.0</title>
+<link rel="stylesheet" href="/app.css">
+<header><button onclick="toggleNav()" title="Menu" id="burger">☰</button><b class="logo"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M2 7 12 2 22 7 12 12Z M2 12 12 17 22 12 M2 17 12 22 22 17"/></svg> ProjectLens</b><select id="project" onchange="openProject(this.value)"></select><button id="search" onclick="find()"></button><button id="lang" onclick="switchLang()"></button><button onclick="theme()" title="Theme">◐</button><button onclick="configure()" title="DeepSeek API Key">⚙</button><button class="primary" id="add" onclick="imports()"></button></header>
+<div id="shell"><nav id="nav"></nav><main id="main"></main><aside id="ai"></aside></div>
+<dialog id="modal"></dialog><input type="file" id="folder" webkitdirectory multiple hidden>
+<div id="toast" role="status"></div><script src="/app.js"></script></html>

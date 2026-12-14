@@ -1,0 +1,11 @@
+services:
+  projectlens:
+    build: .
+    environment:
+      PORT: "4318"
+    ports:
+      - "127.0.0.1:4318:4318"
+    volumes:
+      - lens:/app/data
+volumes:
+  lens:
